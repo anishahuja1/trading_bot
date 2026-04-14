@@ -1,0 +1,19 @@
+# Environment Variables (Contains your Secret Keys!)
+.env
+
+# Python-specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logging
+logs/
+*.log
+
+# Project specific
+.vscode/
+.idea/
+dist/
+build/
+*.egg-info/
